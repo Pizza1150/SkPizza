@@ -1,0 +1,13 @@
+name: SkPizza
+version: '${version}'
+
+main: me.pizza.skpizza.SkPizza
+api-version: '1.21.11'
+load: POSTWORLD
+
+authors: [ Pizza ]
+
+depend:
+  - MMOItems
+  - MythicLib
+  - MythicMobs
